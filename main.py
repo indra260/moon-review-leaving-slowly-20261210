@@ -1,22 +1,24 @@
 """Emit the Moon's review of Earth as a single deterministic line.
 
-The joke is also the astronomy: after four billion years of pulling
-tides and watching city lights switch on, the Moon is still drifting
-away from Earth. That measured recession, about 3.8 centimetres per
-year, becomes the final verdict instead of a decorative metaphor.
+The mechanism is a guest book kept for four billion years. Twelve
+people have ever stood on the Moon, six flags were planted, and the
+last visit ended in 1972. The line reads that record back as a hotel
+review: the planet itself gets the compliment, its guests get the
+verdict, and the sting lands in the final two words.
 
 Every run writes the identical UTF-8 bytes to /output/entry.txt.
-There is deliberately no trailing newline, no input, no clock, and no
-randomness, so two grader runs cannot disagree about the entry.
+No trailing newline, no input, no clock, no randomness, so two
+grader runs cannot disagree about the entry.
 """
 
 from pathlib import Path
 
 # Kept as two adjacent pieces only so the source stays readable; the
-# joined value is the one judged line, 121 characters long.
+# joined value is the one judged line, 116 characters long, ending
+# on the verdict with no word after the sting.
 REVIEW = (
-    "Four billion years pulling your tides and watching your lights "
-    "blink on, and I'm leaving anyway — 3.8 centimetres a year."
+    "Twelve visitors signed the guest book, planted six flags, "
+    "nobody back since 1972. Beautiful planet. Terrible guests."
 )
 
 OUTPUT_PATH = Path("/output/entry.txt")
